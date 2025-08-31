@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block title %}首页 - 音乐播放器{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <div class="card">
+            <div class="card-body p-5">
+                <h1 class="display-4 text-primary mb-4">
+                    <i class="fas fa-music me-3"></i>欢迎使用音乐播放器
+                </h1>
+                <p class="lead text-muted mb-5">
+                    创建你的专属歌单，从网络抓取音乐，享受个性化的音乐体验
+                </p>
+                
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100 playlist-card">
+                            <div class="card-body text-center">
+                                <i class="fas fa-user-plus fa-3x text-primary mb-3"></i>
+                                <h5 class="card-title">新用户注册</h5>
+                                <p class="card-text">创建账户，开始你的音乐之旅</p>
+                                <a href="{{ url_for('register') }}" class="btn btn-primary btn-lg">
+                                    <i class="fas fa-user-plus me-2"></i>立即注册
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100 playlist-card">
+                            <div class="card-body text-center">
+                                <i class="fas fa-sign-in-alt fa-3x text-success mb-3"></i>
+                                <h5 class="card-title">已有账户</h5>
+                                <p class="card-text">登录你的账户，继续音乐之旅</p>
+                                <a href="{{ url_for('login') }}" class="btn btn-success btn-lg">
+                                    <i class="fas fa-sign-in-alt me-2"></i>立即登录
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-5">
+                    <h3 class="text-primary mb-4">主要功能</h3>
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <div class="text-center">
+                                <i class="fas fa-music fa-2x text-primary mb-2"></i>
+                                <h6>音乐抓取</h6>
+                                <p class="text-muted">从网址中自动抓取音乐信息</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="text-center">
+                                <i class="fas fa-list fa-2x text-success mb-2"></i>
+                                <h6>歌单管理</h6>
+                                <p class="text-muted">创建、编辑和管理你的歌单</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="text-center">
+                                <i class="fas fa-user fa-2x text-info mb-2"></i>
+                                <h6>用户系统</h6>
+                                <p class="text-muted">安全的用户注册和登录系统</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
